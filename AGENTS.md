@@ -67,7 +67,7 @@ Applies to forks and to copied/vendored code, submodules, patches, generated cod
 
 This fork is a Bun/Next.js/TypeScript synchronized media-room application with embedded WebSocket realtime handling, Valkey persistence, and Docker deployment.
 
-- Read the package scripts, `src/realtime`, `src/shared`, server bootstrap, and Docker configuration before changing room state or event contracts. Keep client and server schemas synchronized.
+- Read the package scripts, `src/server/realtime`, `src/server/media`, `src/server/redis`, `src/zod`, server bootstrap, and Docker configuration before changing room state or event contracts. Keep client and server schemas synchronized.
 - Verify authorization on the server for every state-changing WebSocket operation; do not trust role claims or secrets supplied by a client. Do not log URL-fragment credentials, user secrets, or session tokens.
 - Add tests for concurrent room updates, reconnects, TTL/expiry, owner/moderator authorization, malformed messages, and multiple clients. Test Valkey behavior with a disposable service and the production Docker path when deployment changes.
 - Use the lockfile and Bun as the project package manager. Run the existing lint/typecheck/test/build scripts; do not silently switch package managers or regenerate the lockfile with a different tool.
