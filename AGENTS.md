@@ -73,5 +73,6 @@ This fork is a Bun/Next.js/TypeScript synchronized media-room application with e
 - Use the lockfile and Bun as the project package manager. Run the existing lint/typecheck/test/build scripts; do not silently switch package managers or regenerate the lockfile with a different tool.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `Web-SyncPlay/Web-SyncPlay`.
 
 This fork integrates Web-SyncPlay behavior and depends on Bun, Next.js, Vidstack, WebSocket, and Valkey. Review parent application and dependency changelogs/security advisories independently.
